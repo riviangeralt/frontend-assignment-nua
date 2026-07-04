@@ -1,0 +1,35 @@
+@use "@styles/variables" as *;
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.placeholder {
+  margin: 0;
+  text-align: center;
+  padding-top: 40%;
+  color: $color-muted;
+}
+
+.footer {
+  flex-shrink: 0;
+  border-top: 1px solid $color-border;
+  padding-top: $spacing-md;
+  margin-top: $spacing-md;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  padding: $spacing-xs 0;
+  color: $color-muted;
+}
+
+.summaryRowTotal {
+  display: flex;
+  justify-content: space-between;
+  padding: $spacing-xs 0;
+  font-weight: 600;
+  font-size: 1.1rem;
+}

@@ -1,0 +1,64 @@
+@use "@styles/variables" as *;
+
+.button {
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  transition: opacity 0.15s ease, background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+.primary {
+  padding: $spacing-sm $spacing-lg;
+  background: $color-accent;
+  color: $color-bg;
+
+  &:hover:not(:disabled) {
+    opacity: 0.85;
+  }
+}
+
+.outline {
+  padding: $spacing-sm $spacing-md;
+  background: $color-bg;
+  border: 1px solid $color-border;
+  color: $color-text;
+
+  &:hover:not(:disabled) {
+    border-color: $color-accent;
+  }
+}
+
+.danger {
+  padding: $spacing-sm $spacing-md;
+  background: $color-bg;
+  border: 1px solid $color-danger;
+  color: $color-danger;
+
+  &:hover:not(:disabled) {
+    opacity: 0.85;
+  }
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: none;
+  padding: 0;
+  color: $color-text;
+
+  &:hover:not(:disabled) {
+    background: $color-border;
+  }
+}
