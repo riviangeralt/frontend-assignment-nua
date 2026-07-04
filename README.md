@@ -12,7 +12,7 @@ Requires Node 18+.
 
 ## Live URL
 
-
+https://frontend-assignment-nua-two.vercel.app/
 
 ## Stack
 
